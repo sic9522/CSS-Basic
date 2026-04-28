@@ -1,0 +1,77 @@
+ @import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@1,100..900&family=Prata&display=swap');
+
+        body {
+            margin: 0;
+            font-family: 'Montserrat', serif;
+        }
+
+        .main-section {
+            padding: 20px;
+        }
+
+        .image-container {
+            height: 500px;
+            background-image: url(https://lh5.googleusercontent.com/proxy/jn1yK56vea84W8xggNnuPlRFm-WhEUVnwzEEd8p_JEYCC2T-gGT1ypsjEIXeojzfvvEEK7N4U9KuMquFLYpeklxyZWA2kzeeHhUTLyfSthCL8xpatkmQIEJRsISWQZux);
+            background-repeat: no-repeat;
+            background-size: cover;
+        }
+
+        h1 {
+            font-family: 'Prata', serif;
+            font-size: 64px;
+            font-weight: 400px;
+            margin-bottom: 0;
+        }
+
+        h3 {
+            font-family: 'prata', serif;
+            font-size: 24px;
+            font-weight: 400;
+            margin-top: 0;
+            margin-bottom: 0;
+        }
+
+        p {
+            font-weight: 600;
+           font-size: 26px;
+           font-family: 'Montserrat', sans-serif;
+           font-style: italic;
+        }
+
+        h6 {
+            font-size: 26px;
+            font-family: 'Prata', serif;
+            padding: 22px;
+            margin-bottom: 0;
+            margin-top: 56px;
+            color: white;
+            border-radius: 6px;
+            background: linear-gradient(90deg, #1e3c72 0%, #cfd8dc 50%, #b3b2b2 100%);
+        }
+        ul {
+            padding: 0;
+            list-style: none;
+        }
+        li {
+            padding-top: 6px;
+            padding-bottom: 6px;
+            padding-left: 22px;
+            border-bottom: 1px solid #dfdfdf;
+        }
+            li a {
+                text-decoration: none;
+            }
+        li a:visited {
+            color: #ff7e00;
+        }
+
+         footer {
+            padding: 16px;
+            background-color: black;
+            text-align: center;
+            
+        }
+
+        footer a {
+            color: white;
+        }
